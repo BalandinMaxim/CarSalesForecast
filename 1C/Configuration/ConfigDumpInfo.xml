@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ОстаткиАвтомобилей" id="8a03d265-22b1-4d5f-9d3b-f36a4fc28d06" configVersion="0de2d6e92dee4e4383430ef3645cbca200000000">
+			<Metadata name="AccumulationRegister.ОстаткиАвтомобилей.Resource.Количество" id="f0456fba-346b-40fc-872a-3ae6cc672310"/>
+		</Metadata>
+		<Metadata name="Catalog.Автомобили" id="4f209e27-4660-424b-9d51-a4c4bc982e18" configVersion="4015309d70d6ea43bb9858dec0a766b000000000"/>
+		<Metadata name="Catalog.Контрагенты" id="71391e96-edf1-4d0f-ab94-202114cb744a" configVersion="ec1670fee5295b45bf9a1a479aaa898600000000"/>
+		<Metadata name="Configuration.Конфигурация" id="070b39b2-c12e-498d-9b75-1a9668686d43" configVersion="8b8090f717310b4081ca5645296bf7cd00000000"/>
+		<Metadata name="Document.ЗакупкаАвтомобилей" id="299771a6-eb1e-4b86-aa61-f613f9a0418e" configVersion="eb238f0aa336dc49b9828cac691b23ae00000000"/>
+		<Metadata name="Document.ПродажаАвтомобилей" id="779dc810-1e9a-44f6-bedf-6c9b7c922315" configVersion="188e0701006af140817e148f23d34a6400000000"/>
+		<Metadata name="Language.Русский" id="b057033a-03e1-45a3-81b2-f3d58efd49ce" configVersion="0d95bc9bb1ae36478617b4746abb69a500000000"/>
+		<Metadata name="Subsystem.УчетПродаж" id="82b4e3f0-0203-4773-8d28-aecdf9575856" configVersion="bfa66afa64ac014f99c2b707bc69a77a00000000"/>
+		<Metadata name="Subsystem.УчетПродаж.Subsystem.Документы" id="b01642ed-aa19-47dc-b5a8-9ed0c3ff0ab8" configVersion="b835ebc95f78004ca7eb289cfb53c76800000000"/>
+		<Metadata name="Subsystem.УчетПродаж.Subsystem.РегистрыНакопления" id="05e153cb-9378-4702-bc70-f5fb88a2c8e4" configVersion="0faab48930c4fe4fac69da127ccdac1c00000000"/>
+		<Metadata name="Subsystem.УчетПродаж.Subsystem.Справочники" id="0cdf46ec-417e-4e09-a6fb-dbaafc556afb" configVersion="d48e4197aad0134c885b84e9f5db30a100000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

@@ -7,19 +7,7 @@ import pandas as pd
 
 from fastapi import HTTPException
 
-# ============================================
-# ЧТЕНИЕ ОБУЧАЮЩЕЙ ТАБЛИЦЫ
-# ============================================
-
 def read_table(file_bytes: bytes, filename: str) -> pd.DataFrame:
-    """
-    Читает обучающую таблицу из двоичных данных.
-
-    Поддерживаемые форматы:
-    - XLSX
-    - XLSM
-    - CSV
-    """
 
     if not file_bytes:
 
@@ -79,10 +67,6 @@ def read_table(file_bytes: bytes, filename: str) -> pd.DataFrame:
             status_code=422,
             detail=f"Ошибка чтения таблицы: {str(error)}"
         )
-
-# ============================================
-# ЧТЕНИЕ МАССИВА ТОВАРОВ
-# ============================================
 
 def parse_products(file_bytes: bytes):
     """

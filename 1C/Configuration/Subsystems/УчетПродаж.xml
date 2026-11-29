@@ -20,7 +20,11 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Автомобили</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗакупкаАвтомобилей</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПродажаАвтомобилей</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ОстаткиАвтомобилей</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ЗакупочныеДанные</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыДокументов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ПрогнозирвоаниеПродаж</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.МенеджерПоУмолчанию</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.КонтрагентПоУмолчанию</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects>

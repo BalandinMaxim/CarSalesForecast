@@ -1,18 +1,98 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
-		<Metadata name="AccumulationRegister.ОстаткиАвтомобилей" id="8a03d265-22b1-4d5f-9d3b-f36a4fc28d06" configVersion="0de2d6e92dee4e4383430ef3645cbca200000000">
-			<Metadata name="AccumulationRegister.ОстаткиАвтомобилей.Resource.Количество" id="f0456fba-346b-40fc-872a-3ae6cc672310"/>
+		<Metadata name="AccumulationRegister.ЗакупочныеДанные" id="8a03d265-22b1-4d5f-9d3b-f36a4fc28d06" configVersion="e7f0ca60bf252240b84278ad42dbd0b500000000">
+			<Metadata name="AccumulationRegister.ЗакупочныеДанные.Dimension.СкидкаЧисло" id="4158cfcd-9d51-4556-8627-234b0d0c1031"/>
+			<Metadata name="AccumulationRegister.ЗакупочныеДанные.Dimension.Автомобиль" id="42f600e9-2b7e-46cf-a735-25e70a54633b"/>
+			<Metadata name="AccumulationRegister.ЗакупочныеДанные.Dimension.Скидка" id="8c7a81a1-9b42-400b-913c-4abfa722c371"/>
+			<Metadata name="AccumulationRegister.ЗакупочныеДанные.Dimension.ДатаПродажи" id="d4d6cb1f-b268-45be-8598-f25aba6f37d4"/>
+			<Metadata name="AccumulationRegister.ЗакупочныеДанные.Resource.Цена" id="e42a4e2e-233a-4cdd-a1cd-24265430543e"/>
+			<Metadata name="AccumulationRegister.ЗакупочныеДанные.Dimension.Месяц" id="ec4c2a8a-4100-4662-941f-a75d756d7951"/>
+			<Metadata name="AccumulationRegister.ЗакупочныеДанные.Resource.Количество" id="f0456fba-346b-40fc-872a-3ae6cc672310"/>
+			<Metadata name="AccumulationRegister.ЗакупочныеДанные.Dimension.ДеньНедели" id="fb0a1fa1-ab39-4c90-9506-4aa0d8262ff0"/>
 		</Metadata>
-		<Metadata name="Catalog.Автомобили" id="4f209e27-4660-424b-9d51-a4c4bc982e18" configVersion="4015309d70d6ea43bb9858dec0a766b000000000"/>
-		<Metadata name="Catalog.Контрагенты" id="71391e96-edf1-4d0f-ab94-202114cb744a" configVersion="ec1670fee5295b45bf9a1a479aaa898600000000"/>
-		<Metadata name="Configuration.Конфигурация" id="070b39b2-c12e-498d-9b75-1a9668686d43" configVersion="8b8090f717310b4081ca5645296bf7cd00000000"/>
-		<Metadata name="Document.ЗакупкаАвтомобилей" id="299771a6-eb1e-4b86-aa61-f613f9a0418e" configVersion="eb238f0aa336dc49b9828cac691b23ae00000000"/>
-		<Metadata name="Document.ПродажаАвтомобилей" id="779dc810-1e9a-44f6-bedf-6c9b7c922315" configVersion="188e0701006af140817e148f23d34a6400000000"/>
+		<Metadata name="Catalog.Автомобили" id="4f209e27-4660-424b-9d51-a4c4bc982e18" configVersion="39b779510a84ea4b904f84afb806f5bf00000000">
+			<Metadata name="Catalog.Автомобили.Attribute.Модель" id="3cd0eda9-ecc0-4e69-a20b-6904ad96917c"/>
+			<Metadata name="Catalog.Автомобили.Attribute.Марка" id="d70fd76b-074b-4d05-98fe-5664a835adc7"/>
+		</Metadata>
+		<Metadata name="Catalog.Автомобили.Form.ФормаЭлемента" id="9133fdbc-d7ba-43e3-a23a-db367e489a54" configVersion="b472bebbbf632148aa4629bcf9f4de5b00000000"/>
+		<Metadata name="Catalog.Автомобили.Form.ФормаЭлемента.Form" id="9133fdbc-d7ba-43e3-a23a-db367e489a54.0" configVersion="05c9f4f4d0747c4c9c62d502555781e000000000"/>
+		<Metadata name="Catalog.Контрагенты" id="71391e96-edf1-4d0f-ab94-202114cb744a" configVersion="debe226695278643b8de30b1fc08d43500000000">
+			<Metadata name="Catalog.Контрагенты.Attribute.ИНН" id="4acc40a4-3d80-4b94-8c2d-fba5833ca4ca"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.КПП" id="f96e3c57-874b-4d35-9068-28e18c0cf742"/>
+		</Metadata>
+		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлемента" id="e73ce86d-0c75-4dab-9991-4bd38f9ade44" configVersion="ee6b7651d1fb514698f65b8627c231b800000000"/>
+		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлемента.Form" id="e73ce86d-0c75-4dab-9991-4bd38f9ade44.0" configVersion="17d111546655554f93e28082ffbe93ae00000000"/>
+		<Metadata name="Catalog.ФизическиеЛица" id="dce1c3f7-ad0a-47a9-b6a0-d5663ae3503d" configVersion="6d47e4c7b3004d40b7753a2f6f00505a00000000">
+			<Metadata name="Catalog.ФизическиеЛица.Attribute.Документ" id="0a85ac1a-374b-4ea2-bdee-3de6cd5a2054"/>
+			<Metadata name="Catalog.ФизическиеЛица.Attribute.ДатаПриемаНаРаботу" id="c0865d28-5cac-481e-9996-66e7aba55535"/>
+			<Metadata name="Catalog.ФизическиеЛица.Attribute.ДатаУвольнения" id="f3308602-6637-4647-8b75-5e1b699836fe"/>
+		</Metadata>
+		<Metadata name="Catalog.ФизическиеЛица.Form.ФормаЭлемента" id="fc697895-77f6-4272-9bee-e440f6a6107d" configVersion="ce781c8d6734324a9ff6016efd2b189c00000000"/>
+		<Metadata name="Catalog.ФизическиеЛица.Form.ФормаЭлемента.Form" id="fc697895-77f6-4272-9bee-e440f6a6107d.0" configVersion="ad68dfe88592854d981df920880c74fb00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="070b39b2-c12e-498d-9b75-1a9668686d43" configVersion="9c7871cbb1d30843878419c1db35fe2a00000000"/>
+		<Metadata name="Configuration.Конфигурация.ClientApplicationInterface" id="b37cd637-73be-44d2-a415-caee3b797068.b" configVersion="5f3d07a06325dc478d8ebe6099f6c13200000000"/>
+		<Metadata name="Constant.КонтрагентПоУмолчанию" id="70481bf3-403c-4686-b784-320889d48b8b" configVersion="ebcc7c51f9c23c4b98e70f52793665f700000000"/>
+		<Metadata name="Constant.МенеджерПоУмолчанию" id="c429569d-118f-42e9-acb3-efee2e67b04a" configVersion="d945bef298eeb0468a2fab45229bc87a00000000"/>
+		<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж" id="9856a5fd-2350-4f21-bcdb-e44c8594c165" configVersion="6a6b81daeb932640ac259296f8ce7b6a00000000">
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.Attribute.ДатаОкокнчанияПолученияПродаж" id="0413be4d-0e73-4af9-ad80-8f9d54a046dc"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.Attribute.ДатаНачалаПолученияПродаж" id="0a788cb6-6f5c-4312-a847-92c5800adf97"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеЗакупки" id="15084ec4-493d-446c-a00d-50bda9e6eeb1"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Автомобиль" id="1b672698-ae74-4403-96f7-226046e0d8f8"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеЗакупки.Attribute.Количество" id="21ecc6e6-dd63-4c90-8d60-ae224b450b36"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж" id="2c8610bf-88ab-4576-bb4a-29c68c8bec2c"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеЗакупки.Attribute.Цена" id="41fc093e-bcf1-4996-9650-3e27c40c330c"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Среднее7Дней" id="4fce0033-97cb-41ec-96c0-7b81ea6e43b5"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.СкидкаЧисло" id="710a2832-b20d-4c1e-b5b6-77793d96388c"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Цена" id="867dc159-f250-4d69-ac00-cc5bea4aab45"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Лаг7Дней" id="91f17b58-06fe-4a68-b384-b532b6c0d398"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Лаг3Дня" id="bc1f93dd-9613-42bf-8d3f-ed26ce61f856"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Лаг1День" id="bd95b68d-4431-4f0c-b913-d5bd6fcdb574"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.ДатаПродажи" id="bdc26135-9e86-47c4-baec-fd5947bb2089"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.ДеньНедели" id="c02ec320-ef15-4cac-a96f-29d1cd49e5f6"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеЗакупки.Attribute.Автомобиль" id="c046749a-db56-45b7-afa6-80a7b79aa9c8"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Скидка" id="d42cd5cb-0265-47eb-bfb4-4463ae2ad709"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Месяц" id="de8035c4-c44c-4993-a5be-7b1781ea0594"/>
+			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Количество" id="f10060ce-e505-44ab-a820-cde89a323209"/>
+		</Metadata>
+		<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.Form.Форма" id="5b15906a-6252-4193-9a4b-574ba79bc0de" configVersion="7e587a1143f5cd48bbe92ffd0cd3658400000000"/>
+		<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.Form.Форма.Form" id="5b15906a-6252-4193-9a4b-574ba79bc0de.0" configVersion="36fadff1b497054482ded320a296b6c000000000"/>
+		<Metadata name="Document.ЗакупкаАвтомобилей" id="299771a6-eb1e-4b86-aa61-f613f9a0418e" configVersion="1dd6d89a486b8648a2ae7b2f958a2cd500000000">
+			<Metadata name="Document.ЗакупкаАвтомобилей.TabularSection.Автомобили" id="0c4b980f-535e-40d0-8420-c4e52b2f6b76"/>
+			<Metadata name="Document.ЗакупкаАвтомобилей.TabularSection.Автомобили.Attribute.ДатаЗакупки" id="15bbaa63-e6b4-4d83-8fe1-aaa4ba0c3ad3"/>
+			<Metadata name="Document.ЗакупкаАвтомобилей.Attribute.Менеджер" id="178b7067-e1e0-48a8-b02c-fd17e2ae9c60"/>
+			<Metadata name="Document.ЗакупкаАвтомобилей.Attribute.Контрагент" id="1f4c3ffd-5187-4103-b741-e1f647fd90d0"/>
+			<Metadata name="Document.ЗакупкаАвтомобилей.TabularSection.Автомобили.Attribute.Количество" id="451a2e7f-cac2-4280-9cda-4304a25db81b"/>
+			<Metadata name="Document.ЗакупкаАвтомобилей.TabularSection.Автомобили.Attribute.Автомобиль" id="47baa499-3e73-4b91-a304-7ad02abf7f75"/>
+			<Metadata name="Document.ЗакупкаАвтомобилей.TabularSection.Автомобили.Attribute.Цена" id="a71559e8-d054-4f19-bae2-0ede431b8aca"/>
+			<Metadata name="Document.ЗакупкаАвтомобилей.Attribute.Комментарий" id="bfe9f5b8-61bf-486b-b803-4713319f70a4"/>
+		</Metadata>
+		<Metadata name="Document.ЗакупкаАвтомобилей.Form.ФормаДокумента" id="748a59a5-47b5-4b5b-a794-6880201c19fd" configVersion="2005343ac337ba438a28dbefebc6682000000000"/>
+		<Metadata name="Document.ЗакупкаАвтомобилей.Form.ФормаДокумента.Form" id="748a59a5-47b5-4b5b-a794-6880201c19fd.0" configVersion="d8fbb6ccfb038c4e88f8c9fa662e44a400000000"/>
+		<Metadata name="Document.ПродажаАвтомобилей" id="779dc810-1e9a-44f6-bedf-6c9b7c922315" configVersion="0d197d771089734fa14b3b9bb963018300000000">
+			<Metadata name="Document.ПродажаАвтомобилей.TabularSection.Автомобили.Attribute.Количество" id="1d9bfa15-0d4b-4fc6-b838-ac78cb26f46d"/>
+			<Metadata name="Document.ПродажаАвтомобилей.TabularSection.Автомобили" id="4e41266b-1371-48b0-8b9b-174b15548bef"/>
+			<Metadata name="Document.ПродажаАвтомобилей.TabularSection.Автомобили.Attribute.Автомобиль" id="58197d95-62bf-42c1-9b7a-637bf2fa7116"/>
+			<Metadata name="Document.ПродажаАвтомобилей.Attribute.Контрагент" id="7cc633b9-5805-4039-bdc1-19678e01955e"/>
+			<Metadata name="Document.ПродажаАвтомобилей.TabularSection.Автомобили.Attribute.Цена" id="7fd25224-1a0c-4ccf-919b-0d04d7965d37"/>
+			<Metadata name="Document.ПродажаАвтомобилей.Attribute.Комментарий" id="86dd990f-c718-4571-9782-33b01f92475b"/>
+			<Metadata name="Document.ПродажаАвтомобилей.TabularSection.Автомобили.Attribute.ДатаПродажи" id="b162e75a-99cc-4099-b5dd-2726014c62a1"/>
+			<Metadata name="Document.ПродажаАвтомобилей.TabularSection.Автомобили.Attribute.Скидка" id="bb977226-91d3-46be-b305-b868de5bbdaf"/>
+			<Metadata name="Document.ПродажаАвтомобилей.Attribute.Менеджер" id="c6d439a3-c2b7-42b7-94c8-15266eb567e1"/>
+			<Metadata name="Document.ПродажаАвтомобилей.TabularSection.Автомобили.Attribute.СкидкаЧисло" id="e6d7223f-49d0-441e-82ae-a34d42bcc89f"/>
+		</Metadata>
+		<Metadata name="Document.ПродажаАвтомобилей.Form.ФормаДокумента" id="28598aeb-a1be-4dae-9b4a-64e194b8b3dc" configVersion="76f29a3a678a814990575a858bc5dd4300000000"/>
+		<Metadata name="Document.ПродажаАвтомобилей.Form.ФормаДокумента.Form" id="28598aeb-a1be-4dae-9b4a-64e194b8b3dc.0" configVersion="2f279dd7b32ee24c89abd546cac1070300000000"/>
+		<Metadata name="Document.ПродажаАвтомобилей.ObjectModule" id="779dc810-1e9a-44f6-bedf-6c9b7c922315.0" configVersion="ac9780cfcff83d40bb35763ac6ee39a800000000"/>
+		<Metadata name="Enum.ВидыДокументов" id="c9bf1d55-1835-41cf-a01e-4bc6b098ac1c" configVersion="78bdfcccb1511c4b96697fce236d113f00000000">
+			<Metadata name="Enum.ВидыДокументов.EnumValue.Права" id="3b798f0c-b1f8-47ef-8356-d3156f132082"/>
+			<Metadata name="Enum.ВидыДокументов.EnumValue.Полис" id="5419a309-0fb8-4354-84c6-ac587a26b6f7"/>
+			<Metadata name="Enum.ВидыДокументов.EnumValue.Паспорт" id="5c95140f-c3e8-418b-ad74-2d55b18982f0"/>
+		</Metadata>
 		<Metadata name="Language.Русский" id="b057033a-03e1-45a3-81b2-f3d58efd49ce" configVersion="0d95bc9bb1ae36478617b4746abb69a500000000"/>
-		<Metadata name="Subsystem.УчетПродаж" id="82b4e3f0-0203-4773-8d28-aecdf9575856" configVersion="bfa66afa64ac014f99c2b707bc69a77a00000000"/>
+		<Metadata name="Subsystem.УчетПродаж" id="82b4e3f0-0203-4773-8d28-aecdf9575856" configVersion="fd00ecd1d88fbf4293987c0f3f8c072600000000"/>
 		<Metadata name="Subsystem.УчетПродаж.Subsystem.Документы" id="b01642ed-aa19-47dc-b5a8-9ed0c3ff0ab8" configVersion="b835ebc95f78004ca7eb289cfb53c76800000000"/>
 		<Metadata name="Subsystem.УчетПродаж.Subsystem.РегистрыНакопления" id="05e153cb-9378-4702-bc70-f5fb88a2c8e4" configVersion="0faab48930c4fe4fac69da127ccdac1c00000000"/>
-		<Metadata name="Subsystem.УчетПродаж.Subsystem.Справочники" id="0cdf46ec-417e-4e09-a6fb-dbaafc556afb" configVersion="d48e4197aad0134c885b84e9f5db30a100000000"/>
+		<Metadata name="Subsystem.УчетПродаж.Subsystem.Справочники" id="0cdf46ec-417e-4e09-a6fb-dbaafc556afb" configVersion="4d2e8873954f3f47ad0a652843277c7d00000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

@@ -246,11 +246,16 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>УчетПродаж</Subsystem>
+			<Constant>МенеджерПоУмолчанию</Constant>
+			<Constant>КонтрагентПоУмолчанию</Constant>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>Автомобили</Catalog>
+			<Catalog>ФизическиеЛица</Catalog>
 			<Document>ЗакупкаАвтомобилей</Document>
 			<Document>ПродажаАвтомобилей</Document>
-			<AccumulationRegister>ОстаткиАвтомобилей</AccumulationRegister>
+			<Enum>ВидыДокументов</Enum>
+			<DataProcessor>ПрогнозирвоаниеПродаж</DataProcessor>
+			<AccumulationRegister>ЗакупочныеДанные</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

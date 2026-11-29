@@ -1,0 +1,495 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаПараметры" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="ГруппаПараметрыРасширеннаяПодсказка" id="5"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаРеквизиты" id="109">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа реквизиты</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа реквизиты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаРеквизитыРасширеннаяПодсказка" id="110"/>
+					<ChildItems>
+						<InputField name="Период" id="1">
+							<DataPath>Период</DataPath>
+							<TitleLocation>Top</TitleLocation>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПериодКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="3"/>
+							<Events>
+								<Event name="OnChange">ПериодПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="СписокНоменклатурДляПрогноза" id="104">
+							<DataPath>СписокНоменклатурДляПрогноза</DataPath>
+							<TitleLocation>Top</TitleLocation>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СписокНоменклатурДляПрогнозаКонтекстноеМеню" id="105"/>
+							<ExtendedTooltip name="СписокНоменклатурДляПрогнозаРасширеннаяПодсказка" id="106"/>
+						</InputField>
+						<InputField name="ДатаФормированияЗакупок" id="111">
+							<DataPath>ДатаФормированияЗакупок</DataPath>
+							<TitleLocation>Top</TitleLocation>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ДатаФормированияЗакупокКонтекстноеМеню" id="112"/>
+							<ExtendedTooltip name="ДатаФормированияЗакупокРасширеннаяПодсказка" id="113"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаКоманды" id="107">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа команды</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа команды</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаКомандыРасширеннаяПодсказка" id="108"/>
+					<ChildItems>
+						<Button name="Заполнить" id="94">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Заполнить</CommandName>
+							<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="95"/>
+						</Button>
+						<Button name="ВыполнитьПрогноз" id="96">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ВыполнитьПрогноз</CommandName>
+							<ExtendedTooltip name="ВыполнитьПрогнозРасширеннаяПодсказка" id="97"/>
+						</Button>
+						<Button name="СоздатьДокументЗакупки" id="98">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.СоздатьДокументЗакупки</CommandName>
+							<ExtendedTooltip name="СоздатьДокументЗакупкиРасширеннаяПодсказка" id="99"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="ГруппаСтраницы" id="60">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="61"/>
+			<ChildItems>
+				<Page name="ГруппаДанныеПродаж" id="62">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Данные продаж</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа данные продаж</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаДанныеПродажРасширеннаяПодсказка" id="63"/>
+					<ChildItems>
+						<Table name="ДанныеПродаж" id="8">
+							<ReadOnly>true</ReadOnly>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<Footer>true</Footer>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ДанныеПродаж</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДанныеПродажКонтекстноеМеню" id="9"/>
+							<AutoCommandBar name="ДанныеПродажКоманднаяПанель" id="10">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ДанныеПродажРасширеннаяПодсказка" id="11"/>
+							<SearchStringAddition name="ДанныеПродажСтрокаПоиска" id="12">
+								<AdditionSource>
+									<Item>ДанныеПродаж</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДанныеПродажСтрокаПоискаКонтекстноеМеню" id="13"/>
+								<ExtendedTooltip name="ДанныеПродажСтрокаПоискаРасширеннаяПодсказка" id="14"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДанныеПродажСостояниеПросмотра" id="15">
+								<AdditionSource>
+									<Item>ДанныеПродаж</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДанныеПродажСостояниеПросмотраКонтекстноеМеню" id="16"/>
+								<ExtendedTooltip name="ДанныеПродажСостояниеПросмотраРасширеннаяПодсказка" id="17"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДанныеПродажУправлениеПоиском" id="18">
+								<AdditionSource>
+									<Item>ДанныеПродаж</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДанныеПродажУправлениеПоискомКонтекстноеМеню" id="19"/>
+								<ExtendedTooltip name="ДанныеПродажУправлениеПоискомРасширеннаяПодсказка" id="20"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДанныеПродажНомерСтроки" id="21">
+									<DataPath>Объект.ДанныеПродаж.LineNumber</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДанныеПродажНомерСтрокиКонтекстноеМеню" id="22"/>
+									<ExtendedTooltip name="ДанныеПродажНомерСтрокиРасширеннаяПодсказка" id="23"/>
+								</LabelField>
+								<InputField name="ДанныеПродажАвтомобиль" id="24">
+									<DataPath>Объект.ДанныеПродаж.Автомобиль</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажАвтомобильКонтекстноеМеню" id="25"/>
+									<ExtendedTooltip name="ДанныеПродажАвтомобильРасширеннаяПодсказка" id="26"/>
+								</InputField>
+								<InputField name="ДанныеПродажДатаПродажи" id="27">
+									<DataPath>Объект.ДанныеПродаж.ДатаПродажи</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажДатаПродажиКонтекстноеМеню" id="28"/>
+									<ExtendedTooltip name="ДанныеПродажДатаПродажиРасширеннаяПодсказка" id="29"/>
+								</InputField>
+								<InputField name="ДанныеПродажДеньНедели" id="30">
+									<DataPath>Объект.ДанныеПродаж.ДеньНедели</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажДеньНеделиКонтекстноеМеню" id="31"/>
+									<ExtendedTooltip name="ДанныеПродажДеньНеделиРасширеннаяПодсказка" id="32"/>
+								</InputField>
+								<InputField name="ДанныеПродажМесяц" id="33">
+									<DataPath>Объект.ДанныеПродаж.Месяц</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажМесяцКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="ДанныеПродажМесяцРасширеннаяПодсказка" id="35"/>
+								</InputField>
+								<CheckBoxField name="ДанныеПродажСкидка" id="36">
+									<DataPath>Объект.ДанныеПродаж.Скидка</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ДанныеПродажСкидкаКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="ДанныеПродажСкидкаРасширеннаяПодсказка" id="38"/>
+								</CheckBoxField>
+								<InputField name="ДанныеПродажСкидкаЧисло" id="39">
+									<DataPath>Объект.ДанныеПродаж.СкидкаЧисло</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажСкидкаЧислоКонтекстноеМеню" id="40"/>
+									<ExtendedTooltip name="ДанныеПродажСкидкаЧислоРасширеннаяПодсказка" id="41"/>
+								</InputField>
+								<InputField name="ДанныеПродажКоличество" id="42">
+									<DataPath>Объект.ДанныеПродаж.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.ДанныеПродаж.TotalКоличество</FooterDataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажКоличествоКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="ДанныеПродажКоличествоРасширеннаяПодсказка" id="44"/>
+								</InputField>
+								<InputField name="ДанныеПродажЦена" id="45">
+									<DataPath>Объект.ДанныеПродаж.Цена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажЦенаКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="ДанныеПродажЦенаРасширеннаяПодсказка" id="47"/>
+								</InputField>
+								<InputField name="ДанныеПродажЛаг1День" id="48">
+									<DataPath>Объект.ДанныеПродаж.Лаг1День</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.ДанныеПродаж.TotalЛаг1День</FooterDataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажЛаг1ДеньКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="ДанныеПродажЛаг1ДеньРасширеннаяПодсказка" id="50"/>
+								</InputField>
+								<InputField name="ДанныеПродажЛаг3Дня" id="51">
+									<DataPath>Объект.ДанныеПродаж.Лаг3Дня</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.ДанныеПродаж.TotalЛаг3Дня</FooterDataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажЛаг3ДняКонтекстноеМеню" id="52"/>
+									<ExtendedTooltip name="ДанныеПродажЛаг3ДняРасширеннаяПодсказка" id="53"/>
+								</InputField>
+								<InputField name="ДанныеПродажЛаг7Дней" id="54">
+									<DataPath>Объект.ДанныеПродаж.Лаг7Дней</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.ДанныеПродаж.TotalЛаг7Дней</FooterDataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажЛаг7ДнейКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="ДанныеПродажЛаг7ДнейРасширеннаяПодсказка" id="56"/>
+								</InputField>
+								<InputField name="ДанныеПродажСреднее7Дней" id="57">
+									<DataPath>Объект.ДанныеПродаж.Среднее7Дней</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.ДанныеПродаж.TotalСреднее7Дней</FooterDataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеПродажСреднее7ДнейКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ДанныеПродажСреднее7ДнейРасширеннаяПодсказка" id="59"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСпрогнозированныеДанныеЗакупок" id="64">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Спрогнозированные данные закупок</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа спрогнозированные данные закупок</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСпрогнозированныеДанныеЗакупокРасширеннаяПодсказка" id="65"/>
+					<ChildItems>
+						<Table name="ДанныеЗакупки" id="66">
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<Footer>true</Footer>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ДанныеЗакупки</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДанныеЗакупкиКонтекстноеМеню" id="67"/>
+							<AutoCommandBar name="ДанныеЗакупкиКоманднаяПанель" id="68">
+								<ChildItems>
+									<Button name="ДанныеЗакупкиДобавить" id="100">
+										<Type>CommandBarButton</Type>
+										<Representation>PictureAndText</Representation>
+										<CommandName>Form.Item.ДанныеЗакупки.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="ДанныеЗакупкиДобавитьРасширеннаяПодсказка" id="101"/>
+									</Button>
+									<Button name="Удалить" id="102">
+										<Type>CommandBarButton</Type>
+										<Representation>PictureAndText</Representation>
+										<CommandName>Form.Item.ДанныеЗакупки.StandardCommand.Delete</CommandName>
+										<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="УдалитьРасширеннаяПодсказка" id="103"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ДанныеЗакупкиРасширеннаяПодсказка" id="69"/>
+							<SearchStringAddition name="ДанныеЗакупкиСтрокаПоиска" id="70">
+								<AdditionSource>
+									<Item>ДанныеЗакупки</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДанныеЗакупкиСтрокаПоискаКонтекстноеМеню" id="71"/>
+								<ExtendedTooltip name="ДанныеЗакупкиСтрокаПоискаРасширеннаяПодсказка" id="72"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДанныеЗакупкиСостояниеПросмотра" id="73">
+								<AdditionSource>
+									<Item>ДанныеЗакупки</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДанныеЗакупкиСостояниеПросмотраКонтекстноеМеню" id="74"/>
+								<ExtendedTooltip name="ДанныеЗакупкиСостояниеПросмотраРасширеннаяПодсказка" id="75"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДанныеЗакупкиУправлениеПоиском" id="76">
+								<AdditionSource>
+									<Item>ДанныеЗакупки</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДанныеЗакупкиУправлениеПоискомКонтекстноеМеню" id="77"/>
+								<ExtendedTooltip name="ДанныеЗакупкиУправлениеПоискомРасширеннаяПодсказка" id="78"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДанныеЗакупкиНомерСтроки" id="79">
+									<DataPath>Объект.ДанныеЗакупки.LineNumber</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДанныеЗакупкиНомерСтрокиКонтекстноеМеню" id="80"/>
+									<ExtendedTooltip name="ДанныеЗакупкиНомерСтрокиРасширеннаяПодсказка" id="81"/>
+								</LabelField>
+								<InputField name="ДанныеЗакупкиАвтомобиль" id="82">
+									<DataPath>Объект.ДанныеЗакупки.Автомобиль</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеЗакупкиАвтомобильКонтекстноеМеню" id="83"/>
+									<ExtendedTooltip name="ДанныеЗакупкиАвтомобильРасширеннаяПодсказка" id="84"/>
+								</InputField>
+								<InputField name="ДанныеЗакупкиДатаЗакупки" id="85">
+									<DataPath>1/0:15084ec4-493d-446c-a00d-50bda9e6eeb1/0:b6ad1fa4-5c6f-4280-b00f-592acec8d594</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеЗакупкиДатаЗакупкиКонтекстноеМеню" id="86"/>
+									<ExtendedTooltip name="ДанныеЗакупкиДатаЗакупкиРасширеннаяПодсказка" id="87"/>
+								</InputField>
+								<InputField name="ДанныеЗакупкиЦена" id="88">
+									<DataPath>Объект.ДанныеЗакупки.Цена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеЗакупкиЦенаКонтекстноеМеню" id="89"/>
+									<ExtendedTooltip name="ДанныеЗакупкиЦенаРасширеннаяПодсказка" id="90"/>
+								</InputField>
+								<InputField name="ДанныеЗакупкиКоличество" id="91">
+									<DataPath>Объект.ДанныеЗакупки.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.ДанныеЗакупки.TotalКоличество</FooterDataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДанныеЗакупкиКоличествоКонтекстноеМеню" id="92"/>
+									<ExtendedTooltip name="ДанныеЗакупкиКоличествоРасширеннаяПодсказка" id="93"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПрогнозирвоаниеПродаж</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Период" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокНоменклатурДляПрогноза" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список номенклатур для прогноза</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Автомобили</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="ДатаФормированияЗакупок" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата формирования закупок</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Заполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.RotateClockwise</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Заполнить</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ВыполнитьПрогноз" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить прогноз</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить прогноз</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.ShowData</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВыполнитьПрогноз</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="СоздатьДокументЗакупки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать документ закупки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать документ закупки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SpreadsheetReadOnly</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СоздатьДокументЗакупки</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Менеджер" id="10">
+			<DataPath>Объект.Менеджер</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="МенеджерКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="МенеджерРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Контрагент" id="13">
+			<DataPath>Объект.Контрагент</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КонтрагентКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<Table name="Автомобили" id="16">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Автомобили</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="АвтомобилиКонтекстноеМеню" id="17"/>
+			<AutoCommandBar name="АвтомобилиКоманднаяПанель" id="18"/>
+			<ExtendedTooltip name="АвтомобилиРасширеннаяПодсказка" id="19"/>
+			<SearchStringAddition name="АвтомобилиСтрокаПоиска" id="20">
+				<AdditionSource>
+					<Item>Автомобили</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="АвтомобилиСтрокаПоискаКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="АвтомобилиСтрокаПоискаРасширеннаяПодсказка" id="22"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="АвтомобилиСостояниеПросмотра" id="23">
+				<AdditionSource>
+					<Item>Автомобили</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="АвтомобилиСостояниеПросмотраКонтекстноеМеню" id="24"/>
+				<ExtendedTooltip name="АвтомобилиСостояниеПросмотраРасширеннаяПодсказка" id="25"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="АвтомобилиУправлениеПоиском" id="26">
+				<AdditionSource>
+					<Item>Автомобили</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="АвтомобилиУправлениеПоискомКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="АвтомобилиУправлениеПоискомРасширеннаяПодсказка" id="28"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="АвтомобилиНомерСтроки" id="29">
+					<DataPath>Объект.Автомобили.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АвтомобилиНомерСтрокиКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="АвтомобилиНомерСтрокиРасширеннаяПодсказка" id="31"/>
+				</LabelField>
+				<InputField name="АвтомобилиАвтомобиль" id="32">
+					<DataPath>Объект.Автомобили.Автомобиль</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="АвтомобилиАвтомобильКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="АвтомобилиАвтомобильРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="АвтомобилиДатаПродажи" id="35">
+					<DataPath>Объект.Автомобили.ДатаПродажи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="АвтомобилиДатаПродажиКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="АвтомобилиДатаПродажиРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<ColumnGroup name="АвтомобилиГруппаСкидка" id="50">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скидка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Автомобили группа скидка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="АвтомобилиГруппаСкидкаРасширеннаяПодсказка" id="51"/>
+					<ChildItems>
+						<CheckBoxField name="АвтомобилиСкидка" id="44">
+							<DataPath>Объект.Автомобили.Скидка</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Признак</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="АвтомобилиСкидкаКонтекстноеМеню" id="45"/>
+							<ExtendedTooltip name="АвтомобилиСкидкаРасширеннаяПодсказка" id="46"/>
+						</CheckBoxField>
+						<InputField name="АвтомобилиСкидкаЧисло" id="47">
+							<DataPath>Объект.Автомобили.СкидкаЧисло</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Значение</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="АвтомобилиСкидкаЧислоКонтекстноеМеню" id="48"/>
+							<ExtendedTooltip name="АвтомобилиСкидкаЧислоРасширеннаяПодсказка" id="49"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="АвтомобилиЦена" id="38">
+					<DataPath>Объект.Автомобили.Цена</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="АвтомобилиЦенаКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="АвтомобилиЦенаРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="АвтомобилиКоличество" id="41">
+					<DataPath>Объект.Автомобили.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="АвтомобилиКоличествоКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="АвтомобилиКоличествоРасширеннаяПодсказка" id="43"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Комментарий" id="7">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ClearButton>true</ClearButton>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<BackColor>style:ReportHeaderBackColor</BackColor>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="9"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПродажаАвтомобилей</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

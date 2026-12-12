@@ -1,15 +1,31 @@
-# Название модели
-MODEL_NAME = "RandomForestRegressor"
+"""Единая конфигурация API и моделей машинного обучения."""
 
-# Параметры Random Forest
+API_VERSION = "3.0.0"
+
+# Параметры алгоритмов. Обе модели оцениваются на одинаковых временных
+# разбиениях, после чего выбирается модель с минимальным средним MAPE.
 MODEL_PARAMETERS = {
-    "n_estimators": 200,
-    "max_depth": 10,
-    "random_state": 42,
-    "n_jobs": -1
+    "random_forest": {
+        "n_estimators": 200,
+        "max_depth": 10,
+        "random_state": 42,
+        "n_jobs": -1,
+    },
+    "gradient_boosting": {
+        "n_estimators": 300,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "random_state": 42,
+    },
 }
 
-# Количество разделений при временной проверке
+MODEL_DISPLAY_NAMES = {
+    "random_forest": "RandomForestRegressor",
+    "gradient_boosting": "GradientBoostingRegressor",
+}
+
+AVAILABLE_MODELS = list(MODEL_DISPLAY_NAMES.values())
+MODEL_SELECTION_CRITERION = "Минимальный MAPE на временной тестовой выборке"
 TIME_SERIES_SPLITS = 5
 
 REQUIRED_COLUMNS = [
@@ -26,21 +42,18 @@ REQUIRED_COLUMNS = [
     "Лаг1День",
     "Лаг3Дня",
     "Лаг7Дней",
-    "СреднееЗа7Дней"
+    "СреднееЗа7Дней",
 ]
 
-# Целевая переменная
 TARGET = "Продажи"
 
-# Категориальные признаки
 CATEGORICAL_FEATURES = [
     "ИдТовара",
     "НазваниеТовара",
     "ДеньНедели",
-    "ФлагАкции"
+    "ФлагАкции",
 ]
 
-# Числовые признаки
 NUMERIC_FEATURES = [
     "Месяц",
     "Цена",
@@ -49,44 +62,26 @@ NUMERIC_FEATURES = [
     "Лаг1День",
     "Лаг3Дня",
     "Лаг7Дней",
-    "СреднееЗа7Дней"
+    "СреднееЗа7Дней",
 ]
 
-# Общий список признаков
-FEATURES = (
-    CATEGORICAL_FEATURES +
-    NUMERIC_FEATURES
-)
+FEATURES = CATEGORICAL_FEATURES + NUMERIC_FEATURES
 
 COLUMN_ALIASES = {
-
     "идтовара": "ИдТовара",
-
     "названиетовара": "НазваниеТовара",
-
     "дата": "Дата",
-
     "деньнедели": "ДеньНедели",
-
     "месяц": "Месяц",
-
     "цена": "Цена",
-
     "скидка": "Скидка",
-
     "флагакции": "ФлагАкции",
-
     "остаток": "Остаток",
-
     "продажи": "Продажи",
-
     "лаг1день": "Лаг1День",
-
     "лаг3дня": "Лаг3Дня",
-
     "лаг7дней": "Лаг7Дней",
-
-    "среднееза7дней": "СреднееЗа7Дней"
+    "среднееза7дней": "СреднееЗа7Дней",
 }
 
 RUSSIAN_WEEKDAYS = [
@@ -96,43 +91,15 @@ RUSSIAN_WEEKDAYS = [
     "Четверг",
     "Пятница",
     "Суббота",
-    "Воскресенье"
+    "Воскресенье",
 ]
 
 WEEKDAY_ALIASES = {
-
-    "понедельник": 0,
-    "пн": 0,
-    "monday": 0,
-    "mon": 0,
-
-    "вторник": 1,
-    "вт": 1,
-    "tuesday": 1,
-    "tue": 1,
-
-    "среда": 2,
-    "ср": 2,
-    "wednesday": 2,
-    "wed": 2,
-
-    "четверг": 3,
-    "чт": 3,
-    "thursday": 3,
-    "thu": 3,
-
-    "пятница": 4,
-    "пт": 4,
-    "friday": 4,
-    "fri": 4,
-
-    "суббота": 5,
-    "сб": 5,
-    "saturday": 5,
-    "sat": 5,
-
-    "воскресенье": 6,
-    "вс": 6,
-    "sunday": 6,
-    "sun": 6
+    "понедельник": 0, "пн": 0, "monday": 0, "mon": 0,
+    "вторник": 1, "вт": 1, "tuesday": 1, "tue": 1,
+    "среда": 2, "ср": 2, "wednesday": 2, "wed": 2,
+    "четверг": 3, "чт": 3, "thursday": 3, "thu": 3,
+    "пятница": 4, "пт": 4, "friday": 4, "fri": 4,
+    "суббота": 5, "сб": 5, "saturday": 5, "sat": 5,
+    "воскресенье": 6, "вс": 6, "sunday": 6, "sun": 6,
 }

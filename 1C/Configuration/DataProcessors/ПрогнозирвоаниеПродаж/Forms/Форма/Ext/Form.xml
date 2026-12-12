@@ -4,9 +4,21 @@
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
 	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
+		<LabelDecoration name="Проверка" id="114">
+			<TextColor>#339966</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сервис прогнозирования доступен</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПроверкаКонтекстноеМеню" id="115"/>
+			<ExtendedTooltip name="ПроверкаРасширеннаяПодсказка" id="116"/>
+		</LabelDecoration>
 		<UsualGroup name="ГруппаПараметры" id="4">
 			<Title>
 				<v8:item>

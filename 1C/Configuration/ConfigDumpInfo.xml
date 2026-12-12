@@ -55,8 +55,8 @@
 			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Месяц" id="de8035c4-c44c-4993-a5be-7b1781ea0594"/>
 			<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.TabularSection.ДанныеПродаж.Attribute.Количество" id="f10060ce-e505-44ab-a820-cde89a323209"/>
 		</Metadata>
-		<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.Form.Форма" id="5b15906a-6252-4193-9a4b-574ba79bc0de" configVersion="7e587a1143f5cd48bbe92ffd0cd3658400000000"/>
-		<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.Form.Форма.Form" id="5b15906a-6252-4193-9a4b-574ba79bc0de.0" configVersion="36fadff1b497054482ded320a296b6c000000000"/>
+		<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.Form.Форма" id="5b15906a-6252-4193-9a4b-574ba79bc0de" configVersion="869c4c5cceaced46b4a025dc74da4e1a00000000"/>
+		<Metadata name="DataProcessor.ПрогнозирвоаниеПродаж.Form.Форма.Form" id="5b15906a-6252-4193-9a4b-574ba79bc0de.0" configVersion="a16bea8e6c877b40b5ce861e649ee94100000000"/>
 		<Metadata name="Document.ЗакупкаАвтомобилей" id="299771a6-eb1e-4b86-aa61-f613f9a0418e" configVersion="1dd6d89a486b8648a2ae7b2f958a2cd500000000">
 			<Metadata name="Document.ЗакупкаАвтомобилей.TabularSection.Автомобили" id="0c4b980f-535e-40d0-8420-c4e52b2f6b76"/>
 			<Metadata name="Document.ЗакупкаАвтомобилей.TabularSection.Автомобили.Attribute.ДатаЗакупки" id="15bbaa63-e6b4-4d83-8fe1-aaa4ba0c3ad3"/>
